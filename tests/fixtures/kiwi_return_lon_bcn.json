@@ -1,0 +1,326 @@
+{
+  "query": "London → Barcelona on 12/03/2027–14/03/2027, returning 19/03/2027–21/03/2027, 1 adult",
+  "currency": "EUR",
+  "passengers": {
+    "adults": 1,
+    "children": 0,
+    "infants": 0
+  },
+  "resultsCount": 4,
+  "itineraries": [
+    {
+      "id": "18ff01af519b000089748668_0|01af18ff51a000006678b561_0",
+      "tripType": "return",
+      "price": 56.0,
+      "priceFormatted": "56 EUR",
+      "totalDurationSeconds": 16200,
+      "bookingUrl": "https://kiwi.com/u/mxcwjpdp2t",
+      "imageId": "barcelona_es",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 0,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "LTN",
+        "to": "BCN",
+        "departureTime": "2027-03-14T06:00:00",
+        "arrivalTime": "2027-03-14T09:05:00",
+        "durationSeconds": 7500,
+        "stops": 0,
+        "route": [
+          "LTN",
+          "BCN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "LTN",
+            "to": "BCN",
+            "fromCity": "London",
+            "toCity": "Barcelona",
+            "fromName": "Luton",
+            "toName": "Barcelona–El Prat",
+            "fromCountry": "United Kingdom",
+            "toCountry": "Spain",
+            "departureTime": "2027-03-14T06:00:00",
+            "arrivalTime": "2027-03-14T09:05:00",
+            "durationSeconds": 7500,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95361",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": {
+        "from": "BCN",
+        "to": "LTN",
+        "departureTime": "2027-03-19T09:50:00",
+        "arrivalTime": "2027-03-19T11:15:00",
+        "durationSeconds": 8700,
+        "stops": 0,
+        "route": [
+          "BCN",
+          "LTN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "BCN",
+            "to": "LTN",
+            "fromCity": "Barcelona",
+            "toCity": "London",
+            "fromName": "Barcelona–El Prat",
+            "toName": "Luton",
+            "fromCountry": "Spain",
+            "toCountry": "United Kingdom",
+            "departureTime": "2027-03-19T09:50:00",
+            "arrivalTime": "2027-03-19T11:15:00",
+            "durationSeconds": 8700,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95362",
+            "cabinClass": "Economy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "032d01af519a000084d63a36_0|01af18ff51a000006678b561_0",
+      "tripType": "return",
+      "price": 58.0,
+      "priceFormatted": "58 EUR",
+      "totalDurationSeconds": 16500,
+      "bookingUrl": "https://kiwi.com/u/dsnv7cdncq",
+      "imageId": "barcelona_es",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 0,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "STN",
+        "to": "BCN",
+        "departureTime": "2027-03-13T21:45:00",
+        "arrivalTime": "2027-03-14T00:55:00",
+        "durationSeconds": 7800,
+        "stops": 0,
+        "route": [
+          "STN",
+          "BCN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "STN",
+            "to": "BCN",
+            "fromCity": "London",
+            "toCity": "Barcelona",
+            "fromName": "London Stansted",
+            "toName": "Barcelona–El Prat",
+            "fromCountry": "United Kingdom",
+            "toCountry": "Spain",
+            "departureTime": "2027-03-13T21:45:00",
+            "arrivalTime": "2027-03-14T00:55:00",
+            "durationSeconds": 7800,
+            "carrier": "FR",
+            "carrierName": "Ryanair",
+            "flightNumber": "FR9044",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": {
+        "from": "BCN",
+        "to": "LTN",
+        "departureTime": "2027-03-19T09:50:00",
+        "arrivalTime": "2027-03-19T11:15:00",
+        "durationSeconds": 8700,
+        "stops": 0,
+        "route": [
+          "BCN",
+          "LTN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "BCN",
+            "to": "LTN",
+            "fromCity": "Barcelona",
+            "toCity": "London",
+            "fromName": "Barcelona–El Prat",
+            "toName": "Luton",
+            "fromCountry": "Spain",
+            "toCountry": "United Kingdom",
+            "departureTime": "2027-03-19T09:50:00",
+            "arrivalTime": "2027-03-19T11:15:00",
+            "durationSeconds": 8700,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95362",
+            "cabinClass": "Economy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18ff01af519b000089748668_0|01af18ff51a000009fb66d3e_0",
+      "tripType": "return",
+      "price": 60.0,
+      "priceFormatted": "60 EUR",
+      "totalDurationSeconds": 16200,
+      "bookingUrl": "https://kiwi.com/u/x49p3dhqz4",
+      "imageId": "barcelona_es",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 0,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "LTN",
+        "to": "BCN",
+        "departureTime": "2027-03-14T06:00:00",
+        "arrivalTime": "2027-03-14T09:05:00",
+        "durationSeconds": 7500,
+        "stops": 0,
+        "route": [
+          "LTN",
+          "BCN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "LTN",
+            "to": "BCN",
+            "fromCity": "London",
+            "toCity": "Barcelona",
+            "fromName": "Luton",
+            "toName": "Barcelona–El Prat",
+            "fromCountry": "United Kingdom",
+            "toCountry": "Spain",
+            "departureTime": "2027-03-14T06:00:00",
+            "arrivalTime": "2027-03-14T09:05:00",
+            "durationSeconds": 7500,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95361",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": {
+        "from": "BCN",
+        "to": "LTN",
+        "departureTime": "2027-03-19T16:10:00",
+        "arrivalTime": "2027-03-19T17:35:00",
+        "durationSeconds": 8700,
+        "stops": 0,
+        "route": [
+          "BCN",
+          "LTN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "BCN",
+            "to": "LTN",
+            "fromCity": "Barcelona",
+            "toCity": "London",
+            "fromName": "Barcelona–El Prat",
+            "toName": "Luton",
+            "fromCountry": "Spain",
+            "toCountry": "United Kingdom",
+            "departureTime": "2027-03-19T16:10:00",
+            "arrivalTime": "2027-03-19T17:35:00",
+            "durationSeconds": 8700,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95378",
+            "cabinClass": "Economy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "032d01af519a000042997d78_0|01af18ff51a000006678b561_0",
+      "tripType": "return",
+      "price": 61.0,
+      "priceFormatted": "61 EUR",
+      "totalDurationSeconds": 16500,
+      "bookingUrl": "https://kiwi.com/u/dcpwrkczuf",
+      "imageId": "barcelona_es",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 0,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "STN",
+        "to": "BCN",
+        "departureTime": "2027-03-13T21:30:00",
+        "arrivalTime": "2027-03-14T00:40:00",
+        "durationSeconds": 7800,
+        "stops": 0,
+        "route": [
+          "STN",
+          "BCN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "STN",
+            "to": "BCN",
+            "fromCity": "London",
+            "toCity": "Barcelona",
+            "fromName": "London Stansted",
+            "toName": "Barcelona–El Prat",
+            "fromCountry": "United Kingdom",
+            "toCountry": "Spain",
+            "departureTime": "2027-03-13T21:30:00",
+            "arrivalTime": "2027-03-14T00:40:00",
+            "durationSeconds": 7800,
+            "carrier": "FR",
+            "carrierName": "Ryanair",
+            "flightNumber": "FR8214",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": {
+        "from": "BCN",
+        "to": "LTN",
+        "departureTime": "2027-03-19T09:50:00",
+        "arrivalTime": "2027-03-19T11:15:00",
+        "durationSeconds": 8700,
+        "stops": 0,
+        "route": [
+          "BCN",
+          "LTN"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "BCN",
+            "to": "LTN",
+            "fromCity": "Barcelona",
+            "toCity": "London",
+            "fromName": "Barcelona–El Prat",
+            "toName": "Luton",
+            "fromCountry": "Spain",
+            "toCountry": "United Kingdom",
+            "departureTime": "2027-03-19T09:50:00",
+            "arrivalTime": "2027-03-19T11:15:00",
+            "durationSeconds": 8700,
+            "carrier": "W9",
+            "carrierName": "Wizz Air UK",
+            "flightNumber": "W95362",
+            "cabinClass": "Economy"
+          }
+        ]
+      }
+    }
+  ],
+  "searchTimeMs": 1321,
+  "error": null
+}

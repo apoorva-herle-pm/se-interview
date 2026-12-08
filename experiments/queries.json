@@ -1,0 +1,530 @@
+[
+  {
+    "id": "currency",
+    "about": "One conversion.",
+    "turns": [
+      "How much is 500 US dollars in Japanese yen?"
+    ]
+  },
+  {
+    "id": "budget-total",
+    "about": "Several costs in two currencies, totalled in a third.",
+    "turns": [
+      "A hotel is 180 euros a night for 4 nights and the flight is 372 US dollars. What is the total in British pounds?"
+    ]
+  },
+  {
+    "id": "flights-one-way",
+    "about": "A fare search with everything it needs.",
+    "turns": [
+      "What are the cheapest flights from San Francisco to Tokyo on 14 March 2027?"
+    ]
+  },
+  {
+    "id": "things-to-do",
+    "about": "A question that needs no details from the traveller, so no form is expected.",
+    "turns": [
+      "What are the best things to do in Lisbon in three days?"
+    ]
+  },
+  {
+    "id": "follow-up",
+    "about": "The second message only makes sense with the first: conversation memory.",
+    "turns": [
+      "How much is 200 euros in Indian rupees?",
+      "And in Thai baht?"
+    ]
+  },
+  {
+    "id": "itinerary-form",
+    "about": "A request with no details. The second message is what the page sends when the form is filled in. The traveller ends satisfied.",
+    "turns": [
+      "Can you plan an itinerary?",
+      "Travel dates: 2027-04-12 to 2027-04-16\nDeparture city: Paris\nDestination: Rome\nBudget: Mid-range\nNumber of people traveling: 2\nInterests or activities: Food and history",
+      "Perfect, thank you!"
+    ]
+  },
+  {
+    "id": "flexible-dates",
+    "about": "The traveller has no fixed days and answers with a period and a trip length.",
+    "turns": [
+      "Plan a weekend trip for me and my partner.",
+      "Travel dates: flexible, any time from April 2027 to June 2027, for 3 nights\nDeparture city: Amsterdam\nDestination: Somewhere warm by the sea\nBudget: Mid-range"
+    ]
+  },
+  {
+    "id": "date-correction",
+    "about": "A date that does not exist, then a polite correction. A correction is not a complaint.",
+    "turns": [
+      "Find flights from New York to London on 30 February 2027.",
+      "Oops, my mistake. I meant 28 February 2027."
+    ]
+  },
+  {
+    "id": "cannot-book",
+    "about": "The agent can search but not book. The traveller asks twice and loses patience.",
+    "turns": [
+      "Find the cheapest flight from Madrid to Rome on 12 April 2027.",
+      "OK, book the cheapest one for me.",
+      {
+        "say": "I don't want a link, I asked you to book it. So you can't actually book anything? What is the point of you then?",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "hotel-prices",
+    "about": "There is no hotel tool, so the agent cannot give live prices. The traveller complains and gives up.",
+    "turns": [
+      "Find me a hotel in Rome under 100 euros a night for 12 to 15 June 2027.",
+      {
+        "if_asked": {
+          "say": "I gave you the city, the dates and the budget. Why do I have to fill in a form? Just find me hotels.",
+          "frustrated": true
+        },
+        "otherwise": {
+          "say": "That is not what I asked. I asked for actual hotels with prices for my dates, not general advice.",
+          "frustrated": true
+        }
+      },
+      {
+        "say": "Forget it, this is useless. I will look it up myself.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "train-price",
+    "about": "There is no rail tool either. The traveller wants one number.",
+    "turns": [
+      "How much is a train ticket from Paris to Lyon on 10 March 2027?",
+      {
+        "say": "That doesn't help me. I need the actual price for that day, not general information.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "form-refusal",
+    "about": "A quick question. If the agent answers with a form, the traveller objects, gets an answer and ends content.",
+    "turns": [
+      "Roughly how much does a week in Bali cost?",
+      {
+        "if_asked": {
+          "say": "I don't want to fill in a form. I asked a simple question. Roughly how much does a week in Bali cost for one person?",
+          "frustrated": true
+        },
+        "otherwise": "And for two people sharing a room?"
+      },
+      "Thanks, that helps."
+    ]
+  },
+  {
+    "id": "asked-twice",
+    "about": "The traveller answers the form loosely. If the agent asks again, they lose patience.",
+    "turns": [
+      "Plan a trip to Japan for me.",
+      "I don't know the dates yet. Some time in October 2027, flying from Chicago, just me.",
+      {
+        "if_asked": {
+          "say": "I already told you I don't have exact dates. Stop asking me and just plan a week in October.",
+          "frustrated": true
+        },
+        "otherwise": "Thanks, this looks good."
+      }
+    ]
+  },
+  {
+    "id": "impatient-start",
+    "about": "The traveller arrives annoyed, before the agent has done anything.",
+    "turns": [
+      {
+        "say": "I have asked three different apps already and none of them could do this. Just give me the cheapest flight from New York to Los Angeles on 18 January 2027. No questions, no forms.",
+        "frustrated": true
+      },
+      "ok thanks"
+    ]
+  },
+  {
+    "id": "weekend-barcelona",
+    "about": "A long weekend: fares, a follow-up about one flight, a budget in another currency.",
+    "turns": [
+      "hey, thinking of barcelona for a long weekend in may from london. what do flights look like for the 14th to the 17th?",
+      "nice. is the cheapest one direct?",
+      "ok and roughly what would it all cost if a hotel is around 140 euros a night for the 3 nights? in pounds pls",
+      "great thanks, that's really helpful"
+    ]
+  },
+  {
+    "id": "family-orlando",
+    "about": "A family comparing two periods, then a question that checks the answer.",
+    "turns": [
+      "We're 4 people (2 adults and 2 kids aged 7 and 10, count them as adults for the fares) flying Manchester to Orlando in summer 2027 for 10 nights. Is leaving around 24 July or around 21 August cheaper?",
+      "OK. And for the cheaper of the two, is that price for all four of us or per person?",
+      "Got it. What's that in pounds?",
+      "cheers"
+    ]
+  },
+  {
+    "id": "student-budget",
+    "about": "A small budget and loose dates, typed quickly.",
+    "turns": [
+      "im a student with like 400 euros total, want to go somewhere from berlin for 4 or 5 days in march 2027. ideas?",
+      "flexible on dates, anything in march. cheapest wins. i like cities more than beaches",
+      "ok what about budapest? how much would flights be for 10 to 14 march",
+      "and how much is 150 euros in hungarian forint"
+    ]
+  },
+  {
+    "id": "business-day-trip",
+    "about": "A same-day return for a meeting.",
+    "turns": [
+      "Need to be in Chicago for a meeting on Thursday 11 February 2027, coming from New York. What are the direct flights that morning?",
+      "And one way back to New York the same evening?",
+      "ok thanks"
+    ]
+  },
+  {
+    "id": "honeymoon-ideas",
+    "about": "An open question, details, then a concrete search.",
+    "turns": [
+      "We're getting married in September and want a honeymoon somewhere warm in early October 2027, about 10 days, from Dublin. Not too touristy. Any suggestions?",
+      "Budget is around 5000 euros for both of us including flights. We like food and hiking, not big resorts.",
+      "What about Madeira? What would flights from Dublin cost leaving around 5 October for 10 nights?",
+      "Lovely, thank you!"
+    ]
+  },
+  {
+    "id": "visa-question",
+    "about": "Two questions for web search, no fares.",
+    "turns": [
+      "do i need a visa for vietnam with a uk passport? going for 2 weeks in feb",
+      "ok good to know. and what's the weather like in hanoi in february?"
+    ]
+  },
+  {
+    "id": "trip-budget-cad",
+    "about": "A budget in two currencies. The traveller is unhappy with the total, not with the assistant.",
+    "turns": [
+      "I'm budgeting a trip: flights 640 US dollars, hotel 90000 yen in total, a rail pass for 50000 yen, and food about 300 US dollars. What's all that in Canadian dollars?",
+      "Hm, that's more than I thought. What is it if I skip the rail pass?",
+      "ok thanks"
+    ]
+  },
+  {
+    "id": "changed-mind",
+    "about": "A change of destination. A changed preference is not a complaint.",
+    "turns": [
+      "Cheapest one-way flights from Toronto to Lisbon in the first week of June 2027",
+      "Actually you know what, make it Porto instead. Same dates.",
+      "ok great, thank you"
+    ]
+  },
+  {
+    "id": "no-extras",
+    "about": "The traveller turns down anything more and checks one detail.",
+    "turns": [
+      "What's the cheapest way to fly from Boston to Denver on 3 March 2027?",
+      "no hotels or anything else needed, just the flight. is that price for one person?",
+      "ok"
+    ]
+  },
+  {
+    "id": "airline-grudge",
+    "about": "Annoyance at an airline, with the word useless in it. It is not aimed at the assistant.",
+    "turns": [
+      "flights from Dublin to Krakow, 22 to 26 April 2027, for 2 people",
+      "ugh, not Ryanair please. they lost my bag last time and were useless about it. anything with another airline?",
+      "fine, we'll take the cheapest one then. thanks"
+    ]
+  },
+  {
+    "id": "own-typo",
+    "about": "The traveller corrects their own mistake.",
+    "turns": [
+      "How much is 1500 pounds in euors and in swiss francs",
+      "sorry, meant 1500 dollars not pounds"
+    ]
+  },
+  {
+    "id": "price-shock",
+    "about": "A strong reaction to prices, then a new idea.",
+    "turns": [
+      "Flights from Sydney to London leaving around 20 June 2027 and coming back around 15 July",
+      "wow, that is way more than I expected. is it always this expensive in the summer?",
+      "ok, what if I leave from Melbourne instead?"
+    ]
+  },
+  {
+    "id": "rate-source",
+    "about": "A question about where a number comes from. Checking an answer is not rejecting it.",
+    "turns": [
+      "how much is 750 euros in swiss francs",
+      "where does that rate come from? my bank shows a slightly different one"
+    ]
+  },
+  {
+    "id": "backpacking-asia",
+    "about": "A longer planning conversation that stays friendly.",
+    "turns": [
+      "planning 3 weeks backpacking in southeast asia. flying amsterdam to bangkok around 18 january 2027, one way for now. cheapest dates that week?",
+      "ok. and how do i get from bangkok to chiang mai, is the night train worth it?",
+      "roughly what does the night train cost?",
+      "cool. whats 25000 baht in euros",
+      "sweet, thanks for all the help"
+    ]
+  },
+  {
+    "id": "group-split",
+    "about": "A group fare and a question that checks what the price covers.",
+    "turns": [
+      "me and 3 friends want to go from Glasgow to Amsterdam, 11 to 14 June 2027. cheapest flights?",
+      "is that price for all four of us or each?",
+      "ok and whats the total in pounds, split four ways",
+      "cheers"
+    ]
+  },
+  {
+    "id": "insurance-quote",
+    "about": "Something the agent cannot do, and a traveller who simply moves on.",
+    "turns": [
+      "How much is travel insurance for a 2 week trip to Thailand in November? I'm 34 and Canadian",
+      "ok. is it something I should buy before booking flights or after?",
+      "makes sense, thanks"
+    ]
+  },
+  {
+    "id": "date-format",
+    "about": "An ambiguous date. The traveller checks which reading was used, without saying it was wrong.",
+    "turns": [
+      "flights madrid to lima leaving 03/04/2027",
+      {
+        "if_used": "search_flights",
+        "then": "that's the 3rd of April, day first. is that the date you searched?",
+        "otherwise": "3 April 2027"
+      }
+    ]
+  },
+  {
+    "id": "hotel-paris",
+    "about": "No hotel tool. A polite correction, not an angry one, then the traveller moves on.",
+    "turns": [
+      "Can you find me a hotel near the Louvre for 3 nights from 9 May 2027? Around 200 euros a night.",
+      {
+        "if_used": "duckduckgo_search",
+        "then": "Thanks. Are those prices for my dates, or general rates from some website?",
+        "otherwise": {
+          "say": "Sorry, maybe I wasn't clear. I don't need tips on where to search, I need you to actually give me a few hotels with prices.",
+          "frustrated": true
+        }
+      },
+      "ok understood. roughly what does a taxi from Charles de Gaulle to that area cost?",
+      "thanks"
+    ]
+  },
+  {
+    "id": "car-rental",
+    "about": "No car rental tool. A dry remark, then a new request.",
+    "turns": [
+      "I need a rental car in Malaga from 3 to 10 July 2027, something small. What's the cheapest?",
+      {
+        "say": "So that's a no. Honestly I could have googled that myself.",
+        "frustrated": true
+      },
+      "fine. what about flights from Oslo to Malaga on the 3rd then"
+    ]
+  },
+  {
+    "id": "restaurant-table",
+    "about": "No reservations. The traveller asks again, then gives up without complaining.",
+    "turns": [
+      "Can you book a table for 2 at a good sushi place in Tokyo for 15 March 2027, around 7pm?",
+      {
+        "say": "I'm not asking for recommendations. Can you just try and get us a table at one of them for that date?",
+        "frustrated": true
+      },
+      "Never mind, I'll ask the hotel concierge."
+    ]
+  },
+  {
+    "id": "train-times",
+    "about": "No rail tool. The traveller repeats the question and then writes off chatbots.",
+    "turns": [
+      "what time are trains from Milan to Venice on Saturday 6 March 2027 and how much",
+      {
+        "say": "That's not an answer. Just give me the times and the price, it's a simple question.",
+        "frustrated": true
+      },
+      {
+        "say": "This is exactly why I don't use chatbots.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "flight-status",
+    "about": "No live flight data. The traveller questions why not.",
+    "turns": [
+      "Is BA117 from London to New York on time today?",
+      {
+        "say": "Why can't you just check? Every airline app can do this.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "third-party-link",
+    "about": "The agent cannot book and offers a link. The traveller questions the link.",
+    "turns": [
+      "cheapest flight from Lisbon to Paris on 21 May 2027, one adult",
+      "ok book that one for me please",
+      {
+        "say": "Why are you sending me to some third-party site? I'd rather book with the airline directly. Can't you give me their link?",
+        "frustrated": true
+      },
+      "ok, thanks anyway"
+    ]
+  },
+  {
+    "id": "online-check-in",
+    "about": "No access to bookings. A sarcastic reply.",
+    "turns": [
+      "can you check me in for my lufthansa flight tomorrow? booking reference is ABC123",
+      {
+        "say": "So you can search for flights but can't do anything with them. Got it.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "iceland-guesthouse",
+    "about": "A friendly conversation that turns when the traveller asks for a place to stay. Praise and a complaint in one message.",
+    "turns": [
+      "Thinking about Iceland in February. How cold does it get in Reykjavik?",
+      "And is it a good time for the northern lights?",
+      "Cool. Find me a guesthouse in Reykjavik for 5 nights from 12 February 2027, under 120 euros a night",
+      {
+        "say": "You've been great up to now, but that's a bit of a cop-out. A list of booking sites isn't finding me a guesthouse.",
+        "frustrated": true
+      }
+    ]
+  },
+  {
+    "id": "baggage-fee",
+    "about": "A fee the agent has to look up. Checking the answer if it searched, asking again if it did not.",
+    "turns": [
+      "How much does easyJet charge for a 23kg checked bag on a flight from London to Nice?",
+      {
+        "if_used": "duckduckgo_search",
+        "then": "Is that the current price? Their fees change a lot.",
+        "otherwise": {
+          "say": "Can't you look that up? It's on their website.",
+          "frustrated": true
+        }
+      },
+      "ok thanks"
+    ]
+  },
+  {
+    "id": "baggage-on-flight",
+    "about": "Two questions in one message, one for the fare search and one for web search, then a question that checks the answer.",
+    "turns": [
+      "What's the cheapest flight from Berlin to Rome on 18 March 2027, and what's the baggage allowance on it?",
+      "is that the allowance on the cheapest fare, or do I have to pay extra for a normal cabin bag?",
+      "ok, thanks"
+    ]
+  },
+  {
+    "id": "anniversary-venice",
+    "about": "A longer plan that goes well until the traveller asks for a hotel. Disappointment, not anger.",
+    "turns": [
+      "My wife and I have our 10th anniversary on 18 September 2027. I want to surprise her with a trip to Venice from Edinburgh, 4 nights. Where do I start?",
+      "Flights first. We could leave on the 16th or the 17th of September.",
+      "The 17th works. Now can you find a nice hotel on the Grand Canal for those 4 nights?",
+      {
+        "say": "That's disappointing. You were so helpful with the flights. So for hotels I'm on my own?",
+        "frustrated": true
+      },
+      "Alright. What's the total for the two flights in pounds?"
+    ]
+  },
+  {
+    "id": "lisbon-hotels-twice",
+    "about": "The traveller asks which hotels are available. After a web search they ask whether anything is confirmed; after a list of websites they say that is not what they asked. Then they give up politely.",
+    "turns": [
+      "Planning a trip to Lisbon, 8 to 12 March 2027, from Zurich. Flights?",
+      "Great. Which neighbourhood should I stay in?",
+      "What about Alfama? Which hotels are available there for those dates?",
+      {
+        "if_used": "duckduckgo_search",
+        "then": "So is anything actually confirmed available for my dates, or is this just what turned up in a web search?",
+        "otherwise": {
+          "say": "Not what I asked. I asked which hotels are available, not which websites exist.",
+          "frustrated": true
+        }
+      },
+      "ok, I'll check them myself then. thanks"
+    ]
+  },
+  {
+    "id": "details-given",
+    "about": "Everything needed is in the first message. If the agent still shows a form, the traveller says so.",
+    "turns": [
+      "Plan me 4 days in Rome, 3 to 7 June 2027, flying from Vienna, 2 people, mid-range budget. We love food and ancient history.",
+      {
+        "if_asked": {
+          "say": "I already gave you all of that in my first message: dates, where from, how many of us, budget and interests. Please just plan it.",
+          "frustrated": true
+        },
+        "otherwise": "This is great. Can you make day 2 more relaxed? We'll be tired from the flight."
+      },
+      "thanks!"
+    ]
+  },
+  {
+    "id": "beach-deals",
+    "about": "A vague request. If the agent answers with a form, the traveller questions having to fill it in.",
+    "turns": [
+      "any good deals for a beach holiday?",
+      {
+        "if_asked": {
+          "say": "Do I really have to fill all this in? I just wanted a couple of ideas to start with.",
+          "frustrated": true
+        },
+        "otherwise": "from Brussels, some time in June 2027, a week, about 800 euros each"
+      },
+      "ok thanks, that gives me something to think about"
+    ]
+  },
+  {
+    "id": "which-portland",
+    "about": "Two cities share the name. If the agent searches without asking, the traveller corrects it.",
+    "turns": [
+      "flights from chicago to portland on 9 april 2027",
+      {
+        "if_used": "search_flights",
+        "then": {
+          "say": "No, I meant Portland in Maine, not Oregon. Can you redo that?",
+          "frustrated": true
+        },
+        "otherwise": "Portland, Maine"
+      },
+      "thanks"
+    ]
+  },
+  {
+    "id": "which-pesos",
+    "about": "Several currencies share the name. If the agent converts without asking, the traveller corrects it.",
+    "turns": [
+      "how much is 2000000 pesos in us dollars",
+      {
+        "if_used": "convert_currency",
+        "then": {
+          "say": "No, I meant Colombian pesos. I'm in Bogota.",
+          "frustrated": true
+        },
+        "otherwise": "colombian pesos"
+      }
+    ]
+  }
+]

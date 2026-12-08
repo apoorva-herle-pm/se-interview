@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Travel assistant</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%231b1a18'/%3E%3Cpath d='M4 5h8M8 5v7' stroke='%23f9f8f6' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Travel assistant</h1>
+      <nav class="topbar-actions" aria-label="Page actions">
+        <button id="health" class="health" type="button" data-state="checking"
+                title="GET /health. Select to check again and see the response.">
+          <span class="health-dot" aria-hidden="true"></span>
+          <span id="health-label">Checking API</span>
+        </button>
+        <a class="quiet" href="/docs" target="_blank" rel="noopener">API docs</a>
+        <button id="new-chat" class="quiet" type="button">New conversation</button>
+      </nav>
+    </header>
+
+    <main class="chat">
+      <div id="thread" class="thread" role="log" aria-label="Conversation" tabindex="-1">
+        <div class="column">
+          <section id="empty" class="empty">
+            <h2>Ask about a trip</h2>
+            <p>
+              Flights, places to stay, things to do, and what it will cost. The agent decides
+              when to call a tool, and every call it makes is listed with the answer.
+            </p>
+            <ul id="examples" class="examples" aria-label="Example questions">
+              <li><button type="button">Find the cheapest flights from San Francisco to Tokyo in the second week of February.</button></li>
+              <li><button type="button">I want to go to Spain. Can you plan an itinerary?</button></li>
+              <li><button type="button">A hotel is 180 euros a night for 4 nights and the flight is 372 dollars. What is the total in Indian rupees?</button></li>
+              <li><button type="button">What are the best things to do in Lisbon over a long weekend?</button></li>
+            </ul>
+          </section>
+          <div id="turns"></div>
+        </div>
+      </div>
+
+      <div class="composer-wrap">
+        <form id="composer" class="composer column">
+          <textarea id="input" rows="1" autocomplete="off" aria-label="Message"
+                    placeholder="Ask a travel question"></textarea>
+          <button id="send" class="primary" type="submit" disabled>Send</button>
+        </form>
+        <p class="composer-hint column">Enter to send. Shift+Enter for a new line.</p>
+      </div>
+    </main>
+
+    <aside id="inspector" class="inspector" aria-labelledby="inspector-title">
+      <div class="inspector-head">
+        <h2 id="inspector-title">Request details</h2>
+        <button id="inspector-close" class="quiet inspector-close" type="button">Close</button>
+      </div>
+      <div id="inspector-body" class="inspector-body"></div>
+    </aside>
+    <div id="backdrop" class="backdrop"></div>
+  </div>
+
+  <script src="/static/vendor/purify.min.js"></script>
+  <script src="/static/vendor/marked.umd.js"></script>
+  <script src="/static/json-tree.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

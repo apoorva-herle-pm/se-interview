@@ -1,0 +1,202 @@
+{
+  "query": "SFO → NRT on 17/02/2027, 1 adult [≤0 stops/sector]",
+  "currency": "USD",
+  "passengers": {
+    "adults": 1,
+    "children": 0,
+    "infants": 0
+  },
+  "resultsCount": 4,
+  "itineraries": [
+    {
+      "id": "0f9c209f51820000f0bf23e9_0",
+      "tripType": "oneway",
+      "price": 372.0,
+      "priceFormatted": "372 USD",
+      "totalDurationSeconds": 40200,
+      "bookingUrl": "https://kiwi.com/u/zu96j4wz3p",
+      "imageId": "tokyo_jp",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 1,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "SFO",
+        "to": "NRT",
+        "departureTime": "2027-02-17T15:45:00",
+        "arrivalTime": "2027-02-18T19:55:00",
+        "durationSeconds": 40200,
+        "stops": 0,
+        "route": [
+          "SFO",
+          "NRT"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "SFO",
+            "to": "NRT",
+            "fromCity": "San Francisco",
+            "toCity": "Tokyo",
+            "fromName": "San Francisco International",
+            "toName": "Narita International",
+            "fromCountry": "United States",
+            "toCountry": "Japan",
+            "departureTime": "2027-02-17T15:45:00",
+            "arrivalTime": "2027-02-18T19:55:00",
+            "durationSeconds": 40200,
+            "carrier": "ZG",
+            "carrierName": "ZIPAIR",
+            "flightNumber": "ZG25",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": null
+    },
+    {
+      "id": "0f9c188451820000b659a0c8_0|0f9c188451820000b659a0c8_1",
+      "tripType": "oneway",
+      "price": 459.0,
+      "priceFormatted": "459 USD",
+      "totalDurationSeconds": 40800,
+      "bookingUrl": "https://kiwi.com/u/6u477fmgq9",
+      "imageId": "tokyo_jp",
+      "baggage": {
+        "personalItem": 1,
+        "cabinBag": 0,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "SFO",
+        "to": "NRT",
+        "departureTime": "2027-02-17T11:05:00",
+        "arrivalTime": "2027-02-18T15:25:00",
+        "durationSeconds": 40800,
+        "stops": 0,
+        "route": [
+          "SFO",
+          "NRT"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "SFO",
+            "to": "NRT",
+            "fromCity": "San Francisco",
+            "toCity": "Tokyo",
+            "fromName": "San Francisco International",
+            "toName": "Narita International",
+            "fromCountry": "United States",
+            "toCountry": "Japan",
+            "departureTime": "2027-02-17T11:05:00",
+            "arrivalTime": "2027-02-18T15:25:00",
+            "durationSeconds": 40800,
+            "carrier": "NH",
+            "carrierName": "All Nippon Airways",
+            "flightNumber": "NH7",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": null
+    },
+    {
+      "id": "0f9c209f51820000162b0a1a_0",
+      "tripType": "oneway",
+      "price": 916.0,
+      "priceFormatted": "916 USD",
+      "totalDurationSeconds": 40800,
+      "bookingUrl": "https://kiwi.com/u/uk7cjptvk7",
+      "imageId": "tokyo_jp",
+      "baggage": {
+        "personalItem": 0,
+        "cabinBag": 1,
+        "checkedBag": 1
+      },
+      "outbound": {
+        "from": "SFO",
+        "to": "NRT",
+        "departureTime": "2027-02-17T11:05:00",
+        "arrivalTime": "2027-02-18T15:25:00",
+        "durationSeconds": 40800,
+        "stops": 0,
+        "route": [
+          "SFO",
+          "NRT"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "SFO",
+            "to": "NRT",
+            "fromCity": "San Francisco",
+            "toCity": "Tokyo",
+            "fromName": "San Francisco International",
+            "toName": "Narita International",
+            "fromCountry": "United States",
+            "toCountry": "Japan",
+            "departureTime": "2027-02-17T11:05:00",
+            "arrivalTime": "2027-02-18T15:25:00",
+            "durationSeconds": 40800,
+            "carrier": "NH",
+            "carrierName": "All Nippon Airways",
+            "flightNumber": "NH7",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": null
+    },
+    {
+      "id": "0f9c209f51820000b7adc094_0",
+      "tripType": "oneway",
+      "price": 1060.0,
+      "priceFormatted": "1060 USD",
+      "totalDurationSeconds": 40200,
+      "bookingUrl": "https://kiwi.com/u/xuwshq8vp3",
+      "imageId": "tokyo_jp",
+      "baggage": {
+        "personalItem": 0,
+        "cabinBag": 1,
+        "checkedBag": 0
+      },
+      "outbound": {
+        "from": "SFO",
+        "to": "NRT",
+        "departureTime": "2027-02-17T11:50:00",
+        "arrivalTime": "2027-02-18T16:00:00",
+        "durationSeconds": 40200,
+        "stops": 0,
+        "route": [
+          "SFO",
+          "NRT"
+        ],
+        "cabinClass": "Economy",
+        "segments": [
+          {
+            "from": "SFO",
+            "to": "NRT",
+            "fromCity": "San Francisco",
+            "toCity": "Tokyo",
+            "fromName": "San Francisco International",
+            "toName": "Narita International",
+            "fromCountry": "United States",
+            "toCountry": "Japan",
+            "departureTime": "2027-02-17T11:50:00",
+            "arrivalTime": "2027-02-18T16:00:00",
+            "durationSeconds": 40200,
+            "carrier": "AS",
+            "carrierName": "Alaska Airlines",
+            "flightNumber": "AS7315",
+            "cabinClass": "Economy"
+          }
+        ]
+      },
+      "inbound": null
+    }
+  ],
+  "searchTimeMs": 4888,
+  "error": null
+}

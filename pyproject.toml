@@ -2,12 +2,12 @@
 name = "se-interview"
 version = "0.1.0"
 description = "A simple LangGraph agent with web search capability"
-authors = ["Your Name <your.email@example.com>"]
+authors = ["Apoorva Herle <157547222+herleapoorva@users.noreply.github.com>"]
 readme = "README.md"
 package-mode = false
 
 [tool.poetry.dependencies]
-python = "^3.11"
+python = ">=3.11,<3.15"
 langgraph = "^0.2"
 langchain = "^0.3"
 langchain-community = "^0.3"
@@ -16,7 +16,21 @@ ddgs = "^9.0"
 python-dotenv = "^1.0"
 fastapi = "^0.115"
 uvicorn = "^0.32"
+httpx = "^0.28"
+arize-phoenix-otel = "^0.17.3"
+openinference-instrumentation-langchain = "^0.1.91"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8"
+
+[tool.poetry.group.eval.dependencies]
+arize-phoenix-evals = "^3.10.0"
+arize-phoenix-client = "^3.8.0"
 
 [build-system]
 requires = ["poetry-core"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
